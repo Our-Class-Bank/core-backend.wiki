@@ -6,7 +6,7 @@
 ## details
 
 - [ ] 계좌 설계
-    - [ ] immutable 로 설계하며 용돈 type 을 구분한다.
+    - immutable 로 설계하며 용돈 type 을 구분한다.
 - 학생 권한 api
     - [ ] 계좌생성 api
     - [ ] 내 계좌 입출금 기록 조회 api
