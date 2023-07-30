@@ -5,6 +5,9 @@
 
 ## details
 
+> 리팩토링
+- [x] jpql 이 작동하지 않던 문제 해결
+
 > 신용평가 모델
 - [ ] CREDIT_SCORE_WORKER 권한 생성 및 부여
 - [ ] CRUD 구현
