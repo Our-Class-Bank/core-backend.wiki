@@ -10,9 +10,12 @@
 
 > 신용평가 모델
 - [x] CREDIT_EVALUATOR 권한 생성 및 부여
-- [ ] crud 구현
+- [x] crud 구현
     - [x] 개인 회원 평가 api
     - [x] 이력 조회 api for CREDIT_EVALUATOR
-    - [ ] 내 이력 조회 api
-- [ ] validation
+- [x] validation
     - [x] 신용평가점수 범위는 0 to 100 입니다.
+
+> 내 정보
+
+- [x] 내 신용평가 이력 조회 api
