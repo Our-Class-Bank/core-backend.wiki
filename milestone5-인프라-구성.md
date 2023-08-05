@@ -18,7 +18,7 @@
         - application - grant select, insert, update, delete
         - monitor - grant select
 - monitoring
-    - [x] file 로 저장
+    - [x] 서버에 file 로 저장
 - [ ] ssl
 
 > 기능 구현
