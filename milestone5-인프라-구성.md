@@ -5,10 +5,12 @@
 
 ## details
 
-> 인프라 구성
-- [ ] elastic beanstalk 구성
-    - [ ] ec2, rdb
-- [ ] elastic ip
+> 인프라 구성 with lightsail
+- [x] instance
+    - Ubuntu, 2 GB RAM, 2 vCPUs, 60 GB SSD
+- [x] elastic ip - 43.200.121.145
+- [x] rdb
+    - MySQL database (8.0.34), 1 GB RAM, 2 vCPUs, 40 GB SSD
 - [ ] monitoring
     - [ ] cloudwatch
 - [ ] https 구성 (optional)
