@@ -8,7 +8,7 @@
 > 인프라 구성 with lightsail
 - [x] instance
     - Ubuntu, 2 GB RAM, 2 vCPUs, 60 GB SSD
-- [x] elastic ip - 43.200.121.145
+- [x] elastic ip
 - [x] rdb
     - MySQL database (8.0.34), 1 GB RAM, 2 vCPUs, 40 GB SSD
     - [x] 계정 분리
