@@ -19,7 +19,7 @@
         - monitor - grant select
 - monitoring
     - [x] file 로 저장
-- [ ] ssl 구성
+- [ ] ssl
 
 > 기능 구현
 - 신용평가
