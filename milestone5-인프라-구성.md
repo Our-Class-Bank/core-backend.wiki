@@ -17,7 +17,8 @@
         - root - grant all
         - application - grant select, insert, update, delete
         - monitor - grant select
-- [ ] monitoring
+- monitoring
+    - [x] file 로 저장
 - [ ] https 구성 (optional)
 
 > 기능 구현
