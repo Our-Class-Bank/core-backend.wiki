@@ -19,7 +19,7 @@
     - [ ] cloudwatch
 - [ ] https 구성 (optional)
 
-> 추가 기능 구현
+> 기능 추가 구현 / 개선
 - [ ] 신용평가
     - [ ] ROLE_CREDIT_EVALUATOR 가 실행한 신용평가 목록 api
     - [ ] 같은 반 현재 신용평가 점수 조회 api
