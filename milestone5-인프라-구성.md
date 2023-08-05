@@ -18,7 +18,6 @@
         - application - grant select, insert, update, delete
         - monitor - grant select
 - [ ] monitoring
-    - [ ] cloudwatch
 - [ ] https 구성 (optional)
 
 > 기능 구현
