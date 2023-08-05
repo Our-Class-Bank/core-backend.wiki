@@ -6,6 +6,8 @@
 ## details
 
 > 인프라 구성 with lightsail
+
+[인프라 구성 정보](https://github.com/Our-Class-Bank/core-backend/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%84%B8%ED%8C%85-%EC%A0%95%EB%B3%B4)
 - [x] instance
     - Ubuntu, 2 GB RAM, 2 vCPUs, 60 GB SSD
 - [x] elastic ip
