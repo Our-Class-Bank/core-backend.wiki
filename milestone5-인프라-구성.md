@@ -11,6 +11,10 @@
 - [x] elastic ip - 43.200.121.145
 - [x] rdb
     - MySQL database (8.0.34), 1 GB RAM, 2 vCPUs, 40 GB SSD
+    - [x] 계정 분리
+        - root
+        - application - grant select, insert, update, delete
+        - monitor - grant select
 - [ ] monitoring
     - [ ] cloudwatch
 - [ ] https 구성 (optional)
