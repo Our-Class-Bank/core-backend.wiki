@@ -10,10 +10,10 @@
 [인프라 구성 정보](https://github.com/Our-Class-Bank/core-backend/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%84%B8%ED%8C%85-%EC%A0%95%EB%B3%B4)
 - [x] instance
     - Ubuntu, 2 GB RAM, 2 vCPUs
-    - [x] elastic ip
+    - elastic ip
 - [x] rdb
     - MySQL database (8.0.34), 1 GB RAM, 2 vCPUs
-    - [x] 계정 분리
+    - 계정 분리
         - root - grant all
         - application - grant select, insert, update, delete
         - monitor - grant select
