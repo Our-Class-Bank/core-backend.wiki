@@ -20,7 +20,7 @@
 > monitoring
 - [x] 서버에 file 로 저장
 
-> 기타
+> optional
 - [ ] ssl
 
 ### 기능 구현
