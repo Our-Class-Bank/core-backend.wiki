@@ -5,7 +5,7 @@
 
 ## details
 
-### 인프라 구성 with lightsail
+### 1. 인프라 구성 with lightsail
 
 [인프라 구성 정보](https://github.com/Our-Class-Bank/core-backend/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%84%B8%ED%8C%85-%EC%A0%95%EB%B3%B4)
 > instance
@@ -23,14 +23,14 @@
 > optional
 - [ ] ssl
 
-### 기능 구현
+### 2. 기능 구현
 > 신용평가
 - [x] ROLE_CREDIT_EVALUATOR 가 실행한 신용평가 목록 api
 
 > 같은 반
 - [x] 현재 신용평가 점수 조회 api
 
-### 리팩토링
+### 3. 리팩토링
 > 회원
 - [x] 비밀번호 초기화 api 개선
 
