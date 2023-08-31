@@ -8,6 +8,9 @@
 > admin 기능
 - [x] 회원가입 api
 
+> 계좌이력 조회시 실행자 이름이 나오도록 수정
+- [x] 입출금 이력 조회 execute by BANKER
+
 > 모니터링
 - [x] slack 알림 구현
 - [x] 500 exception 은 모두 알림 설정
