@@ -8,7 +8,7 @@
 > admin 기능
 - [x] 회원가입 api
 
-> 계좌이력 조회시 실행자 이름이 나오도록 수정
+> 계좌이력 조회시 소유회원, 실행회원 이름이 나오도록 수정
 - [x] PocketMoneyAccountHistoryResponse 에 UserRespone 를 inner 객체로 추가
 
 > 모니터링
