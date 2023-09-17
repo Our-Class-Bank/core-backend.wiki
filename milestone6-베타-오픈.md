@@ -20,3 +20,6 @@
 
 ### 3. 리팩토링
 - [x] util, test api endpoint 개선
+
+### 4. dev 인프라 구성
+- [x] prod 와 동일하게 구성
